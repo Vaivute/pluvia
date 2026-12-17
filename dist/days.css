@@ -394,7 +394,17 @@ h2 {
 }
 .deck {
   gap: 15px;
-  margin: 25px 0;
+  margin: 25px 0 16px;
+}
+.listening-note {
+  max-width: 48ch;
+  margin-bottom: 20px;
+  letter-spacing: -0.015em;
+  text-wrap: pretty;
+}
+.listening-note strong {
+  font: 625 1em/1.4 var(--display);
+  letter-spacing: -0.025em;
 }
 .transport {
   margin-left: -9px;
@@ -660,7 +670,10 @@ footer {
   }
   .deck {
     gap: 9px;
-    margin: 18px 0;
+    margin: 18px 0 12px;
+  }
+  .listening-note {
+    margin-bottom: 16px;
   }
   .transport {
     gap: 1px;
@@ -715,7 +728,7 @@ footer {
   }
   .deck {
     gap: 10px;
-    margin: 17px 0 20px;
+    margin: 17px 0 12px;
   }
   .time {
     font-size: 0.8rem;
