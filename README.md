@@ -23,7 +23,7 @@ The player, library and journal share one page. On a phone you can listen as you
 
 ## How the weather becomes a record
 
-- **Sound**. The rain pattern sets the pace of the notes, temperature changes the resonance of ten simulated bowls and wind shifts their pitch. Each piece lasts 32 seconds.
+- **Sound**. Each imagined raindrop strikes one of [ten virtual bowls](score.mjs). As the rain builds, the notes fall closer together. Stronger winds raise their pitch, and colder air lets them ring longer. Each piece lasts 32 seconds.
 - **Image**. Rain shapes the hills in Skies. In the modernist prints, rain and wind influence the dry ink marks across the paper.
 - **Memory**. A seed from the date and place makes each composition repeatable. The same day always sounds the same.
 
