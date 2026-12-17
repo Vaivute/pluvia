@@ -193,6 +193,63 @@ nav svg {
   border: 1.6px solid currentColor;
   border-radius: 50px;
 }
+.composition {
+  border-bottom: 1px solid currentColor;
+  letter-spacing: -0.015em;
+}
+.composition summary {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 5px clamp(18px, 2.5vw, 36px);
+  padding-block: 16px;
+  cursor: pointer;
+  list-style: none;
+  touch-action: manipulation;
+}
+.composition summary::-webkit-details-marker {
+  display: none;
+}
+.composition summary:focus-visible {
+  outline-offset: -2px;
+}
+.composition strong {
+  font: 680 clamp(1.125rem, 1.7vw, 1.5rem) / 1.14 var(--display);
+  letter-spacing: -0.038em;
+}
+.composition span,
+.composition p {
+  text-wrap: pretty;
+}
+.composition svg {
+  width: 28px;
+  height: 28px;
+  stroke-width: 1.6;
+}
+.composition[open] .expand {
+  display: none;
+}
+.composition p {
+  max-width: 70ch;
+  padding-bottom: 18px;
+}
+@media (max-width: 940px) {
+  .composition summary {
+    grid-template-columns: 1fr auto;
+    column-gap: 10px;
+    padding-block: 12px 14px;
+  }
+  .composition svg {
+    grid-column: 2;
+    grid-row: 1;
+    width: 25px;
+    height: 25px;
+  }
+  .composition span {
+    grid-column: 1 / -1;
+    line-height: 1.32;
+  }
+}
 #records {
   display: grid;
   grid-template-columns: 1.14fr 1fr;
@@ -394,17 +451,7 @@ h2 {
 }
 .deck {
   gap: 15px;
-  margin: 25px 0 16px;
-}
-.listening-note {
-  max-width: 48ch;
-  margin-bottom: 20px;
-  letter-spacing: -0.015em;
-  text-wrap: pretty;
-}
-.listening-note strong {
-  font: 625 1em/1.4 var(--display);
-  letter-spacing: -0.025em;
+  margin: 25px 0;
 }
 .transport {
   margin-left: -9px;
@@ -670,10 +717,7 @@ footer {
   }
   .deck {
     gap: 9px;
-    margin: 18px 0 12px;
-  }
-  .listening-note {
-    margin-bottom: 16px;
+    margin: 18px 0;
   }
   .transport {
     gap: 1px;
@@ -704,7 +748,7 @@ footer {
     display: block;
     max-width: 484px;
     margin: auto;
-    padding: 30px 0 19px;
+    padding: 22px 0 19px;
   }
   #sleeve {
     width: 94%;
@@ -728,7 +772,7 @@ footer {
   }
   .deck {
     gap: 10px;
-    margin: 17px 0 12px;
+    margin: 17px 0 20px;
   }
   .time {
     font-size: 0.8rem;
@@ -829,6 +873,9 @@ footer {
   }
 }
 @media (max-width: 360px) {
+  .composition strong {
+    font-size: 1.0625rem;
+  }
   .identity {
     gap: 10px;
   }

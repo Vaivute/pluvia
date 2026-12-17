@@ -11,7 +11,7 @@
     <meta name="theme-color" content="#dcff37" />
     <link rel="icon" href="mark.svg" />
     <link rel="preload" href="fonts/stack-sans-notch-latin-wght-normal.woff2" as="font" crossorigin />
-    <link rel="stylesheet" href="days.css?v=22e2442" />
+    <link rel="stylesheet" href="days.css?v=3e5aa7b4" />
     <script type="module" src="app.mjs"></script>
   </head>
   <body>
@@ -27,14 +27,26 @@
     </header>
     <main>
       <div class="stage">
+        <details class="composition" id="composition">
+          <summary>
+            <strong>How weather becomes music</strong>
+            <span>Rain sets the rhythm. Wind lifts the pitch. Cold lets the notes linger.</span>
+            <svg viewBox="0 0 28 28" aria-hidden="true">
+              <circle cx="14" cy="14" r="13" />
+              <path d="M8 14h12" />
+              <path class="expand" d="M14 8v12" />
+            </svg>
+          </summary>
+          <p>
+            Pluvia turns an imagined day into 32 seconds of music. Each raindrop plays one of ten
+            virtual bowls. In a drizzle, you hear the spaces between notes. In a downpour, the notes
+            tumble over one another.
+          </p>
+        </details>
         <section id="records" aria-label="Day player" tabindex="-1">
           <div id="sleeve"></div>
           <div class="details">
             <div id="track"></div>
-            <p class="listening-note">
-              <strong>Imagine rain on ten tuned bowls.</strong> The harder it rains, the faster the notes
-              fall. Wind lifts their pitch. Cold air lets them linger.
-            </p>
             <div id="journal"></div>
           </div>
         </section>
