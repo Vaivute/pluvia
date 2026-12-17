@@ -2,15 +2,17 @@
 
 *Find beauty in the grey*
 
+[**Try Pluvia in your browser →**](https://vaivute.github.io/pluvia/) · No sign-in or download needed.
+
 What if you could collect a rainy day the way you collect records?
 
 Pluvia pairs 36 imagined days across nine cities with original prints and short pieces of music. Choose a sleeve, play the weather, then keep the day with a line about something you noticed.
 
 <p>
-  <img src="dist/thumbs/break.webp" alt="Cloud break, London. Cream lines cross a red sun and a black staircase." width="24%">
-  <img src="dist/thumbs/bloom.webp" alt="Soft thunder, São Paulo. A blue flower opens against pink petals." width="24%">
-  <img src="dist/thumbs/echo.webp" alt="Echo chamber, Tokyo. Striped discs overlap blue rings." width="24%">
-  <img src="dist/thumbs/blue.webp" alt="The blue hour, Seattle. A vermilion sun hangs over ultramarine hills." width="24%">
+  <a href="https://vaivute.github.io/pluvia/"><img src="dist/thumbs/break.webp" alt="Cloud break, London. Cream lines cross a red sun and a black staircase." width="24%"></a>
+  <a href="https://vaivute.github.io/pluvia/"><img src="dist/thumbs/bloom.webp" alt="Soft thunder, São Paulo. A blue flower opens against pink petals." width="24%"></a>
+  <a href="https://vaivute.github.io/pluvia/"><img src="dist/thumbs/echo.webp" alt="Echo chamber, Tokyo. Striped discs overlap blue rings." width="24%"></a>
+  <a href="https://vaivute.github.io/pluvia/"><img src="dist/thumbs/blue.webp" alt="The blue hour, Seattle. A vermilion sun hangs over ultramarine hills." width="24%"></a>
 </p>
 
 ## The idea
