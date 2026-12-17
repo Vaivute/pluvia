@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Pluvia · Find beauty in the grey</title>
+    <meta
+      name="description"
+      content="Collect beautiful days in small weather prints, music and a memory of your own."
+    />
+    <meta name="theme-color" content="#dcff37" />
+    <link rel="icon" href="mark.svg" />
+    <link rel="preload" href="fonts/stack-sans-notch-latin-wght-normal.woff2" as="font" crossorigin />
+    <link rel="stylesheet" href="days.css" />
+    <script type="module" src="app.mjs"></script>
+  </head>
+  <body>
+    <header class="mast" id="gallery">
+      <div class="identity">
+        <h1><img src="mark.svg" width="36" height="36" alt="" />pluvia</h1>
+        <p>Find beauty in the grey</p>
+      </div>
+      <nav aria-label="On this page">
+        <a href="#collection" data-do="reset">Library</a>
+        <a href="#collection" id="mine-link" data-do="my-link">My days</a>
+      </nav>
+    </header>
+    <main>
+      <div class="stage">
+        <section id="records" aria-label="Day player" tabindex="-1">
+          <div id="sleeve"></div>
+          <div class="details">
+            <div id="track"></div>
+            <div id="journal"></div>
+          </div>
+        </section>
+        <p id="audio-error" role="status"></p>
+        <p id="storage-error" role="status"></p>
+      </div>
+      <section id="collection" aria-labelledby="heading">
+        <div class="section-title">
+          <h2 id="heading">Library <span id="count" aria-live="polite"></span></h2>
+          <div class="tools">
+            <button id="locations" data-do="locations" aria-controls="cities" aria-expanded="false">
+              City
+            </button>
+            <button id="mine" data-do="mine" aria-pressed="false">My days</button>
+          </div>
+        </div>
+        <div id="cities" class="filter" role="group" aria-label="Filter by city" hidden></div>
+        <div id="styles" class="filter" role="group" aria-label="Filter by art style"></div>
+        <div id="prints"></div>
+      </section>
+      <noscript>Turn on JavaScript to see and hear the collection.</noscript>
+    </main>
+    <footer>
+      <p>36 imagined days across nine cities. Rain shapes the prints and the music.</p>
+      <p id="storage-note">Your collection stays in this browser.</p>
+    </footer>
+    <audio id="sound" preload="metadata"></audio>
+  </body>
+</html>
